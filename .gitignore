@@ -25,3 +25,6 @@ models/*.h5
 # OS files
 .DS_Store
 Thumbs.db
+
+# Temporary files
+*.tmp
