@@ -1,5 +1,5 @@
-from pathlib import Path
 
+from pathlib import Path
 
 # ============================================================
 # PROJECT ROOT
@@ -51,8 +51,14 @@ APP_DIR = PROJECT_ROOT / "app"
 
 NUM_CLASSES = 20
 
-SAMPLE_RATE = 22050
-
+# Audio preprocessing
+SAMPLE_RATE = 32000
 SEGMENT_DURATION = 5
 
+# Mel-spectrogram parameters
+N_MELS = 128
+N_FFT = 1024
+HOP_LENGTH = 320
+
+# EfficientNetB0 input dimensions
 IMAGE_SIZE = (224, 224)
