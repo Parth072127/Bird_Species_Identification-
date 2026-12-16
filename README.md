@@ -6,6 +6,11 @@ Develop a deep-learning-based system to identify bird species from audio recordi
 
 The system also uses Grad-CAM (Gradient-weighted Class Activation Mapping) to visualize the time-frequency regions that influence the model's predictions, improving the interpretability of the classification results.
 
+
+## Project Dashboard
+
+![BirdScope Dashboard](docs/images/dashboard.webp)
+
 ## 📂 Dataset
 
 **Dataset:** BirdCLEF 2023
