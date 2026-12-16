@@ -9,7 +9,7 @@ The system also uses Grad-CAM (Gradient-weighted Class Activation Mapping) to vi
 
 ## Project Dashboard
 
-![BirdScope Dashboard](docs/images/dashboard.webp.png)
+![BirdScope Dashboard](docs/dashboard.webp.png)
 
 ## 📂 Dataset
 
